@@ -1,0 +1,9 @@
+Nemotron 3 Diarization
+Copyright NVIDIA Corporation. Source: https://huggingface.co/nvidia/Nemotron-3-Diarization
+Use of this model is governed by the OpenMDW License Agreement, version 1.1 (LICENSE-OpenMDW-1.1.txt,
+https://openmdw.ai/license/1-1/). NVIDIA's model card, with its notices, is NVIDIA-MODEL-CARD.md.
+
+nemotron3-diar-coreai-f16-1.aar is a modified distribution made by Crayon Box for the Desk app: the model's
+encoder and head exported as one fixed-shape streaming step and converted to Core AI at F16 precision
+(NemotronDiarizerStep.aimodel), with the model's learned silence embedding (silence.f32). The weights are
+otherwise unchanged. Conversion: tools/diarizer/convert.py in the Desk repository.
